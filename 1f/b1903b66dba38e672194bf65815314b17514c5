@@ -1,0 +1,23 @@
+MANIFEST.in
+  s_efdc1d3f4781b0::t_3362133084f801 5
+README.md
+  s_efdc1d3f4781b0::t_3362133084f801 13-17
+examples/http_example_quickstart.py
+  s_efdc1d3f4781b0::t_3362133084f801 1-25
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.2-bit.2+419f699",
+  "base_commit_sha": "1fb1903b66dba38e672194bf65815314b17514c5",
+  "prompts": {},
+  "sessions": {
+    "s_efdc1d3f4781b0": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c5cd-3869-73c2-ba16-06606af22788",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "doris-xiao-bybit <doris.xiao@bybit.com>"
+    }
+  }
+}
