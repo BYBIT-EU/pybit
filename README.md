@@ -10,6 +10,11 @@ session = HTTP(testnet=True)
 print(session.get_orderbook(category="spot", symbol="BTCUSDC"))
 ```
 
+Run the [HTTP quickstart](examples/http_example_quickstart.py) with
+`python examples/http_example_quickstart.py`. It queries the Testnet order book
+without credentials. To also query your unified USDC balance, set both
+`BYBIT_EU_TESTNET_API_KEY` and `BYBIT_EU_TESTNET_API_SECRET`.
+
 The REST client defaults to `api.bybit.eu`; `testnet=True` selects
 `api-testnet.bybit.eu`. Pass `api_key` and `api_secret` for signed
 requests and set `rsa_authentication=True` for RSA credentials. Method names
